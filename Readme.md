@@ -7,7 +7,10 @@ The dockerfile contains dockerbuild context for the application
 
 #Setup : how to use
 
-clone this repo :https://github.com/Tupesh/Cloud-tech-Task2
+clone this repo :
+```bash
+git clone https://github.com/Tupesh/Cloud-tech-Task2
+``` 
 
 After cloning change directory to the project
 ```bash
