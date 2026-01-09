@@ -5,7 +5,7 @@ https://github.com/ybkuroki/vuejs-webapp-sample
 
 The dockerfile contains dockerbuild context for the application
 
-#Setup : how to use
+# Setup : how to use
 
 clone this repo :
 ```bash
