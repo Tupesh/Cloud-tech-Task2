@@ -40,4 +40,4 @@ docker container run --name container1 -p 8000:80 demoapp/vuejs:v1
 ```
 
 # Access the contents: 
-➜  Local:   http://localhost:3000/
+➜  Local:   http://localhost:8000/
