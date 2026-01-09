@@ -1,4 +1,4 @@
-##Dockerizing and serving Vue js app
+## Dockerizing and serving Vue js app
 
 The vuejs-webapp-sample app has been cloned from the git repo : 
 https://github.com/ybkuroki/vuejs-webapp-sample
@@ -14,7 +14,7 @@ After cloning change directory to the project
 cd cloud-tech-task2
 ```
 
-run the docker build command 
+run the docker build command to build the image
 ```bash 
 docker build -t demoapp/vuejs:v1 .
 ```
@@ -39,5 +39,5 @@ run the container
 docker container run --name container1 -p 8000:80 demoapp/vuejs:v1 
 ```
 
-#Access the contents: 
+# Access the contents: 
 ➜  Local:   http://localhost:3000/
